@@ -2,7 +2,7 @@ Are you a bachelor moved to a new city or family relocating to a new place? Whom
 
 ![](https://s3.amazonaws.com/7silo.penzu.com/photos/5678934/big/property_rental_area_in_Edinburgh.jpg?1567769554) 
 
-**Below are a number of steps that you can take to make your house hunting job faster than it usually requires to be. **
+**Below are a number of steps that you can take to make your house hunting job faster than it usually requires to be.** 
 
 **Determine your budget**
 
