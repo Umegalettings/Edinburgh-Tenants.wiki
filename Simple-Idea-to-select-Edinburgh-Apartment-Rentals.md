@@ -8,7 +8,7 @@ Are you a bachelor moved to a new city or family relocating to a new place? Whom
 
 Your budget is the foremost step before you decide on anything while renting a home. Pen down your income and expenses like loans, groceries, car payments, phone bill, clothing, entertainment, etc. based on these, you can look for a house for rent at the cost that you’ll be able to afford it. It will help you get Edinburgh Apartment Rentals within your budget.
  
-**Start hunting early **
+**Start hunting early**
 
 Earlier, it is always safer to begin your house-hunting process, say about at least three months proceeding to your date. You can get the Edinburgh Apartment Rentals that best suits your taste and fulfils your requirements like price, location, transportation, amenities, safety and convenience and this will avoid the last-minute rush.
   
