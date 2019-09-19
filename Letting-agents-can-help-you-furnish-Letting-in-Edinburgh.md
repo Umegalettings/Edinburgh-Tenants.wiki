@@ -1,6 +1,6 @@
 Fewer void periods and an ever-growing number of students, the appeal to rent to students is clear, with lovely yields. Whether you require rent property to the student to find what you need to know as a student landlord” guide below!  
 
-**Why should rent property to students? **
+**Why should rent property to students?**
 
 **Guaranteed rental market**- Demand and struggling in a student’s area are always strong and dependable. By [letting in Edinburgh](http://www.umega.co.uk/blog/holiday-letting-vs-long-term-letting/) to students, you’ll always have a guaranteed market, no matter what is happening to the economy. 
 Reliable tenants- Students are generally reliable tenants, as their rent is subsidized by student’s loans. Even if a tenant has issues paying on time, you can always fall back on their sponsor to pay the rent on their behalf.  
