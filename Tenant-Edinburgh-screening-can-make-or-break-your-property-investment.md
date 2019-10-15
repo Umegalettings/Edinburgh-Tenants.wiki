@@ -4,7 +4,7 @@ There can be good tenants and there are bad tenants. Every landlord knows the im
 
 Deciding whom you rent your home is one of the daunting decisions a landlord will make. Whom can you trust with your belongings and how can you save yourself and your property to make your investment worthy? However, the online Tenant Edinburgh screening is one of the crucial decisions in the leasing process and we have broken down some of the points that landlords can consider while scheduling an online tenant screening process.
 
-**What a Rental Application should include? **
+**What a Rental Application should include?**
 
 All landlords should begin their leasing process by having the potential tenant filling out a rental application. Rental applications are an amazing way for the landlord to get basic personal information about the Tenant Edinburgh.
 
