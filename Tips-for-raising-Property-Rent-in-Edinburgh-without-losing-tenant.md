@@ -10,7 +10,7 @@ As a landlord, you need to check the market price and research well to set your 
 
 You need to clearly state the increase in the rent in the agreement but you also need to give a reminder for it. It will be easy for the tenant to be familiar with the increase in the Property Rent in Edinburgh prior. You can send them, emails or letters of agreement along with the written notice with the increase of rent specific time duration such as 30 or 60 days is given before the lease expires.
 
-**Who can help you? **
+**Who can help you?**
 
 Implementing these strategies will keep your tenants for the long term with you and besides you can also enhance your income from the property in Edinburgh. If you own a property but confused with the rental charges, don’t worry as [Umega Letting](https://www.umega.co.uk/) double award winner in Edinburgh is here to assist you! We have experienced staff that has been in the field for years and are familiar with the local market; they can guide you well about enhancing property income.
 What are you waiting for? Call our experts to rent your property today at the best prices in the market!
