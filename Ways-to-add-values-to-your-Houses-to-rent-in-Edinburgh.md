@@ -10,12 +10,12 @@ If your investment is a house then the first impression begins on the street. Im
 
 The other areas you need to work on are pointed as follows:
 
-•	Bathrooms Renovations
-•	Window Finishes
-•	Ventilation
-•	Heating and Cooling
-•	Garden and Outdoor Areas
-•	Flooring
+*  Bathrooms Renovations
+*  Window Finishes
+*  Ventilation
+*  Heating and Cooling
+*  Garden and Outdoor Areas
+*  Flooring
 
 **Security**
 
