@@ -1,4 +1,4 @@
-Considering the safety of the employees and customers as a priority, {Umega Letting agents Edinburgh}(https://www.umega.co.uk/) decided to accelerate our work-from-home plans.
+Considering the safety of the employees and customers as a priority, [Umega Letting agents Edinburgh](https://www.umega.co.uk/) decided to accelerate our work-from-home plans.
 
 Our team of letting agents East Lothian will start work from home from the 17th of March 2020. As we think this is our responsible action to take, allowing us to get the social distancing that health experts believe is critical to slowing the spread of COVID-19. Working from home will lessen the spread as well as the chances of people getting the ill and will enable us to maintain a sustainable level of service.
 
