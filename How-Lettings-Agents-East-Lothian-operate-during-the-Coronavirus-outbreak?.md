@@ -11,6 +11,7 @@ We’ll do everything we can to respond as quickly as possible but there are sev
 Whether you are interested in buying, selling or renting properties in Edinburgh, you can get complete assistance for Tenant Philosophy & Landlord related documents like Safety Certificates, Tenant Credit Check, Landlord Insurance, Monthly Statements, and Annual Account, etc. 
 
 <b>How to reach Umega Lettings agents East Lothian or across the UK?</b>
+
 If you require any assistance, you can get in touch by emailing us at info@umega.co.uk or send your queries, will direct to the best letting agent East Lothian, Edinburgh and across the UK. If you are an existing landlord or tenant you can have direct contact with your Relationship Manager.  
 
 Feel free to get in touch with our [letting agents Edinburgh](https://www.umega.co.uk/blog/coronavirus-umega-update/), we would love to assist you for your property affairs from searching tenants to managing your property!!! 
