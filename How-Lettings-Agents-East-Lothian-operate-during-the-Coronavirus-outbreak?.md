@@ -6,7 +6,7 @@ Our team of letting agents East Lothian will start work from home from the 17th 
 
 We’ll do everything we can to respond as quickly as possible but there are several times where we cannot get back as quickly. While we can take care of a lot of our work remotely, even we have a small team that will be present at the office handling the property management and other necessary roles.
  
-**How Lettings agents can help? **
+<b>How Lettings agents can help?</b>
 
 Whether you are interested in buying, selling or renting properties in Edinburgh, you can get complete assistance for Tenant Philosophy & Landlord related documents like Safety Certificates, Tenant Credit Check, Landlord Insurance, Monthly Statements, and Annual Account, etc. 
 
@@ -14,4 +14,4 @@ Whether you are interested in buying, selling or renting properties in Edinburgh
 
 If you require any assistance, you can get in touch by emailing us at info@umega.co.uk or send your queries, will direct to the best letting agent East Lothian, Edinburgh and across the UK. If you are an existing landlord or tenant you can have direct contact with your Relationship Manager.  
 
-Feel free to get in touch with our {letting agents Edinburgh}(https://www.umega.co.uk/blog/coronavirus-umega-update/), we would love to assist you for your property affairs from searching tenants to managing your property!!! 
+Feel free to get in touch with our [letting agents Edinburgh](https://www.umega.co.uk/blog/coronavirus-umega-update/), we would love to assist you for your property affairs from searching tenants to managing your property!!! 
