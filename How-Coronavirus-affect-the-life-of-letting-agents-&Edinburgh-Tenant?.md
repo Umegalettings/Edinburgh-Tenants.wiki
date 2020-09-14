@@ -2,8 +2,8 @@ Coronavirus pandemic created the conditions that hit the Edinburgh rental market
 
 <b>The immediate effect was that the tenancies came to end due to the two major reasons:</b>
 
-* • [Edinburgh Tenants](https://www.umega.co.uk/blog/the-financial-impact-of-coronavirus-on-existing-tenancies/) from overseas left before borders were closed. 
-* • Most students gave up their tenancies and headed to their homes as the university campuses were closed. 
+* [Edinburgh Tenants](https://www.umega.co.uk/blog/the-financial-impact-of-coronavirus-on-existing-tenancies/) from overseas left before borders were closed. 
+* Most students gave up their tenancies and headed to their homes as the university campuses were closed. 
 
 ![](https://75h8flojbt-flywheel.netdna-ssl.com/wp-content/uploads/blog-pic77.jpg)
 
@@ -19,8 +19,8 @@ Generally, picture is positive in the financial impact on the pre-existing tenan
 
 As an [Umega](https://www.umega.co.uk/) tenant, you will be treated as a valued customer as provide high level of services that you can think of. Doesn’t matter whether you are a seasoned Edinburgh Tenant or are renting for the first time, our professional letting agents can help you throughout the process. We aim to help our tenants with: 
 
-*  • Friendly and professional customer service
-*  • Accurate and quick communication 
-*  • High-quality home for you to enjoy
+*  Friendly and professional customer service
+*  Accurate and quick communication 
+*  High-quality home for you to enjoy
 
 Get in touch with us today to find out more information you are looking for, get free rental valuation, our team will be happy to assist you!!!
